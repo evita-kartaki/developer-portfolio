@@ -1,0 +1,37 @@
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { Toaster as Sonner } from "@/components/ui/sonner";
+import { Toaster } from "@/components/ui/toaster";
+import { TooltipProvider } from "@/components/ui/tooltip";
+
+import Index from "./pages/Index.tsx";
+import NotFound from "./pages/NotFound.tsx";
+import Work from "./pages/Work.tsx";
+import AnimationWork from "./pages/AnimationWork.tsx";
+import LandingShowcase from "./pages/LandingShowcase";
+import FullStackShowcase from "./pages/FullStackShowcase";
+
+const queryClient = new QueryClient();
+
+const App = () => (
+  <QueryClientProvider client={queryClient}>
+    <TooltipProvider>
+      <Toaster />
+      <Sonner />
+
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Index />} />
+          <Route path="/work" element={<Work />} />
+          <Route path="/animations" element={<AnimationWork />} />
+          <Route path="/landing-showcase" element={<LandingShowcase />} />
+          <Route path="/fullstack-showcase" element={<FullStackShowcase />} />
+          {/* MUST BE LAST */}
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </BrowserRouter>
+    </TooltipProvider>
+  </QueryClientProvider>
+);
+
+export default App;
