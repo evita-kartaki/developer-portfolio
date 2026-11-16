@@ -45,7 +45,7 @@ const Hero = () => {
             <h1 className="font-display text-5xl font-semibold leading-[1.05] tracking-tight md:text-7xl lg:text-[5.5rem]">
               Junior{" "}
               <span className="relative inline-block">
-                <span className="relative z-10"> webdeveloper</span>
+                <span className="relative z-10">Web Developer</span>
                 <span className="absolute -bottom-2 left-0 right-0 h-3 rounded-full bg-accent/60" aria-hidden />
               </span>{" "}
               & Software Engineering Enthusiast
