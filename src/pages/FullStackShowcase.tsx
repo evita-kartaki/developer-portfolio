@@ -53,6 +53,36 @@ const fullStackProjects = [
   },
 
 
+{
+  title: "NEXORA – Personalized E-Commerce Platform",
+  category: "Full Stack Web Application / Personalized Recommendation System",
+  description:
+    "Full stack εφαρμογή ηλεκτρονικού εμπορίου με ενσωματωμένο σύστημα εξατομικευμένων προτάσεων προϊόντων. Η πλατφόρμα αναπτύχθηκε με Python, Flask και SQLite, προσφέροντας λειτουργίες εγγραφής και σύνδεσης χρηστών, προβολής προϊόντων ανά κατηγορία, διαχείρισης καλαθιού αγορών και ολοκλήρωσης δοκιμαστικών παραγγελιών. Διαθέτει μηχανισμό εξατομίκευσης που αναλύει τις προτιμήσεις των χρηστών, το ιστορικό προβολών και τις αγορές τους, υπολογίζοντας δυναμικά βαθμολογίες ενδιαφέροντος για κάθε κατηγορία προϊόντων. Με βάση τη συμπεριφορά του χρήστη, δημιουργεί προσωποποιημένες προτάσεις και προσαρμόζει το περιεχόμενο της αρχικής σελίδας. Περιλαμβάνει επίσης δυναμικά προφίλ ενδιαφερόντων, κατηγοριοποίηση χρηστών μέσω stereotypes και ενότητα My Preferences για την παρακολούθηση των προτιμήσεων. Το frontend υλοποιήθηκε με HTML, CSS, JavaScript και Jinja2, προσφέροντας σύγχρονο και responsive περιβάλλον χρήστη.",
+  video: "/videos/Application-Presentation-Video.mp4",
+  link: "https://nexora-o5o6.onrender.com",
+  tags: [
+    "Full Stack",
+    "Python",
+    "Flask",
+    "SQLite",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Jinja2",
+    "E-Commerce",
+    "Personalization Engine",
+    "Recommendation System",
+    "User Profiling",
+    "Behavioral Analysis",
+    "Interest Scoring",
+    "User Stereotypes",
+    "Session Authentication",
+    "Responsive Design"
+  ],
+  accent: "pastel-pink",
+},
+
+
 ];
 
 const FullStackShowcase = () => {
