@@ -1,6 +1,30 @@
 import { ExternalLink } from "lucide-react";
 
 const projects = [
+
+    {
+  id: "rembrandt-studio",
+  title: "Rembrandt Studio – Photography Portfolio",
+  description:
+    "Σχεδιασμός και ανάπτυξη ολοκληρωμένης ιστοσελίδας επαγγελματικής παρουσίασης φωτογράφου μέσω WordPress. Δημιουργία φωτογραφικών συλλογών, παρουσίαση υπηρεσιών και ανάδειξη του φωτογραφικού έργου με έμφαση στο visual storytelling, την κομψή αισθητική, την εμπειρία χρήστη και το responsive design.",
+  tags: [
+    "WordPress",
+    "Web Development",
+    "Web Design",
+    "UI/UX",
+    "Photography Portfolio",
+    "Visual Storytelling",
+    "Responsive Design"
+  ],
+  links: [
+    {
+      label: "Visit Website",
+      url: "https://rembrandt-studio-ak.com",
+    },
+  ],
+  accent: "pastel-mint",
+},
+
   {
     id: "articles",
     title: "WordPress Articles & Content Pages",
@@ -79,6 +103,8 @@ const projects = [
     ],
     accent: "pastel-pink",
   },
+
+
 ];
 
 export default function Portfolio() {

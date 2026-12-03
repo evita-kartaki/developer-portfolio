@@ -9,6 +9,7 @@ const landingProjects = [
       "Creative landing page για crypto/on-chain concept με έντονο visual identity και μοντέρνο layout. Το project εστιάζει στο design, το front-end execution και τη συνολική αισθητική εμπειρία.",
     video: "/videos/frenly.mp4",
     link: "https://benevolent-taiyaki-c4136b.netlify.app/",
+    github: "https://github.com/evita-kartaki/creative-homepage-design",
     tags: ["React", "TypeScript", "UI Design", "Landing Page", "Frontend"],
     accent: "pastel-mint",
   },
@@ -22,6 +23,7 @@ const landingProjects = [
     link: "https://guileless-faloodeh-d15072.netlify.app",
     figma:
       "https://www.figma.com/proto/RdSzJSzg81aoD8xymuoDHJ/DONUT?page-id=0%3A1&node-id=2-2&p=f&viewport=-195%2C250%2C0.26&t=oM0O0j4589xLZUut-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2%3A2",
+    github: "https://github.com/evita-kartaki/DonutProject",
     tags: ["React", "TypeScript", "UI Design", "Figma"],
     accent: "pastel-peach",
   },
@@ -33,6 +35,7 @@ const landingProjects = [
       "Futuristic landing page με ενσωματωμένο 3D robot μέσω Spline. Έμφαση στο modern UI, τα neon effects και το responsive design για μια immersive εμπειρία χρήστη.",
     video: "/videos/robot.mp4", 
     link: "https://evita-kartaki.github.io/3d-robot/",
+    github: "https://github.com/evita-kartaki/3d-robot",
     tags: ["HTML", "CSS", "Spline", "3D Integration", "Responsive Design", "UI Design"],
     accent: "neon-purple",
   },
@@ -44,6 +47,7 @@ const landingProjects = [
       "Landing page για digital design studio με καθαρό visual hierarchy και σύγχρονη αισθητική. Έμφαση στο branding, το layout και το polished front-end αποτέλεσμα.",
     video: "/videos/zenith.mp4",
     link: "https://delightful-centaur-48f65a.netlify.app/",
+    github: "https://github.com/evita-kartaki/GalaxyProject",
     tags: ["React", "TypeScript", "Responsive UI", "Visual Design", "Frontend"],
     accent: "pastel-lavender",
   },
@@ -146,6 +150,7 @@ const LandingShowcase = () => {
                         <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </a>
 
+                      {/* FIGMA */}
                       {"figma" in project && project.figma && (
                         <a
                           href={project.figma}
@@ -154,6 +159,19 @@ const LandingShowcase = () => {
                           className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-accent"
                         >
                           Figma design
+                          <ArrowUpRight className="h-4 w-4" />
+                        </a>
+                      )}
+
+                      {/* GITHUB */}
+                      {"github" in project && project.github && (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-accent"
+                        >
+                          GitHub Repository
                           <ArrowUpRight className="h-4 w-4" />
                         </a>
                       )}

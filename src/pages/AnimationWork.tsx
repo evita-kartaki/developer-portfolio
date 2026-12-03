@@ -9,6 +9,7 @@ const animationProjects = [
       "Interactive web experience με 3D visuals, scroll-based κίνηση και δυναμικές αλλαγές στο background κατά την πλοήγηση.",
     video: "/videos/soda-3d.mp4",
     link: "https://soda-3d-project.netlify.app",
+    github: "https://github.com/evita-kartaki/soda-3d-project",
     tags: ["3D UI", "Scroll Animation", "Interactive Design", "Frontend"],
     accent: "pastel-pink",
   },
@@ -19,6 +20,7 @@ const animationProjects = [
       "Creative web page με animated transitions, visual storytelling και interactive στοιχεία που ενισχύουν την εμπειρία χρήστη.",
     video: "/videos/creative-d.mp4",
     link: "https://creative-d.netlify.app/",
+    github: "https://github.com/evita-kartaki/creatine-design",
     tags: ["Animation", "UI Interaction", "Visual Design", "Frontend"],
     accent: "pastel-lavender",
   },
@@ -98,15 +100,36 @@ const AnimationWork = () => {
                       ))}
                     </div>
 
-                    <a
-                      href={project.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent"
-                    >
-                      Δες το animation
-                      <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                    </a>
+                    {/* LINKS */}
+                    <div className="mt-8 flex flex-wrap gap-4">
+
+                      {/* LIVE DEMO */}
+                      {project.link && (
+                        <a
+                          href={project.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent"
+                        >
+                          Live demo
+                          <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                        </a>
+                      )}
+
+                      {/* GITHUB REPOSITORY */}
+                      {project.github && (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-accent"
+                        >
+                          GitHub Repository
+                          <ArrowUpRight className="h-4 w-4" />
+                        </a>
+                      )}
+
+                    </div>
                   </div>
                 </div>
               </article>

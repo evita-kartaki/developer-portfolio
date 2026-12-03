@@ -4,8 +4,8 @@ import { Link } from "react-router-dom";
 
 const projects = [
   {
-    title: "X-Power E-shop",
-    category: "WooCommerce / WordPress",
+    title: "WooCommerce / WordPress",
+    category: "CMS Development",
     description: "Πλήρες WooCommerce e-shop με custom PHP λειτουργίες, SEO-optimized product pages και responsive UI.",
     tags: ["WordPress", "WooCommerce", "PHP", "SEO"],
     accent: "pastel-pink",
@@ -28,6 +28,20 @@ const projects = [
     accent: "neon-purple",
     link: "/fullstack-showcase",
   },
+  {
+  title: "Android Development",
+  category: "Mobile Application Development",
+  description: "Συλλογή native Android εφαρμογών με Kotlin και Jetpack Compose, με έμφαση στο mobile UI, τη διαχείριση δεδομένων, τις υπηρεσίες τοποθεσίας και τη διασύνδεση με cloud υπηρεσίες.",
+  tags: [
+    "Android Studio",
+    "Kotlin",
+    "Jetpack Compose",
+    "Firebase",
+    "SQLite"
+  ],
+  accent: "pastel-lavender",
+  link: "/android-showcase",
+},
   {
     title: "Scroll-based Animations",
     category: "Motion & Interaction",

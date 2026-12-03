@@ -10,6 +10,7 @@ import Work from "./pages/Work.tsx";
 import AnimationWork from "./pages/AnimationWork.tsx";
 import LandingShowcase from "./pages/LandingShowcase";
 import FullStackShowcase from "./pages/FullStackShowcase";
+import AndroidShowcase from "@/pages/AndroidShowcase";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="/animations" element={<AnimationWork />} />
           <Route path="/landing-showcase" element={<LandingShowcase />} />
           <Route path="/fullstack-showcase" element={<FullStackShowcase />} />
+          <Route path="/android-showcase" element={<AndroidShowcase />} />
           {/* MUST BE LAST */}
           <Route path="*" element={<NotFound />} />
         </Routes>

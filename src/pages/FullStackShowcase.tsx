@@ -10,6 +10,7 @@ const fullStackProjects = [
       "Full stack εφαρμογή για τη διαχείριση και κράτηση αιθουσών σε πανεπιστημιακά ή εταιρικά περιβάλλοντα. Το σύστημα υλοποιεί REST API με Django REST Framework και MySQL, προσφέροντας λειτουργίες διαχείρισης χρηστών, ρόλων και χώρων. Υποστηρίζει κρατήσεις σε πραγματικό χρόνο μέσω ημερολογίου, καταγραφή εισόδου επισκεπτών με QR code, καθώς και guest booking χωρίς σύνδεση. Περιλαμβάνει authentication με JWT και Google OAuth, αποστολή email ειδοποιήσεων και σύγχρονο frontend με React, Vite και Bootstrap για δυναμικό και responsive περιβάλλον χρήστη.",
     video: "/videos/bookrooms.mp4",
     link: "https://preeminent-hummingbird-28eaf5.netlify.app",
+    github: "https://github.com/evita-kartaki/book-rooms",
     tags: [
       "Full Stack",
       "Python",
@@ -35,6 +36,7 @@ const fullStackProjects = [
       "Full stack εφαρμογή για τη διαχείριση μαγικών αντικειμένων του Hogwarts, με βασικές κατηγορίες τα Ξόρκια και τα Φίλτρα. Το project υλοποιεί REST API με Express.js, MongoDB Atlas και Mongoose, ακολουθώντας MVC αρχιτεκτονική. Υποστηρίζει CRUD λειτουργίες για προσθήκη, ανάκτηση, ενημέρωση και διαγραφή αντικειμένων, αναζητήσεις με φίλτρα, αλλαγή κατάστασης, αναβάθμιση δύναμης και σύνδεση frontend με live backend μέσω Render.",
     video: "/videos/hogwarts.mp4",
     link: "https://scintillating-cuchufli-8354b2.netlify.app",
+    github: "https://github.com/evita-kartaki/Hogwarts-Magic-Management",
     tags: [
       "Full Stack",
       "JavaScript",
@@ -60,6 +62,7 @@ const fullStackProjects = [
     "Full stack εφαρμογή ηλεκτρονικού εμπορίου με ενσωματωμένο σύστημα εξατομικευμένων προτάσεων προϊόντων. Η πλατφόρμα αναπτύχθηκε με Python, Flask και SQLite, προσφέροντας λειτουργίες εγγραφής και σύνδεσης χρηστών, προβολής προϊόντων ανά κατηγορία, διαχείρισης καλαθιού αγορών και ολοκλήρωσης δοκιμαστικών παραγγελιών. Διαθέτει μηχανισμό εξατομίκευσης που αναλύει τις προτιμήσεις των χρηστών, το ιστορικό προβολών και τις αγορές τους, υπολογίζοντας δυναμικά βαθμολογίες ενδιαφέροντος για κάθε κατηγορία προϊόντων. Με βάση τη συμπεριφορά του χρήστη, δημιουργεί προσωποποιημένες προτάσεις και προσαρμόζει το περιεχόμενο της αρχικής σελίδας. Περιλαμβάνει επίσης δυναμικά προφίλ ενδιαφερόντων, κατηγοριοποίηση χρηστών μέσω stereotypes και ενότητα My Preferences για την παρακολούθηση των προτιμήσεων. Το frontend υλοποιήθηκε με HTML, CSS, JavaScript και Jinja2, προσφέροντας σύγχρονο και responsive περιβάλλον χρήστη.",
   video: "/videos/Application-Presentation-Video.mp4",
   link: "https://nexora-o5o6.onrender.com",
+  github: "https://github.com/evita-kartaki/Nexora",
   tags: [
     "Full Stack",
     "Python",
@@ -166,17 +169,35 @@ const FullStackShowcase = () => {
                       ))}
                     </div>
 
-                    {/* LINK */}
+                    {/* LINKS */}
                     <div className="mt-8 flex flex-wrap gap-4">
-                      <a
-                        href={project.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent"
-                      >
-                        Live demo
-                        <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                      </a>
+
+                      {/* LIVE DEMO */}
+                      {project.link && (
+                        <a
+                          href={project.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-accent"
+                        >
+                          Live demo
+                          <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                        </a>
+                      )}
+
+                      {/* GITHUB REPOSITORY */}
+                      {"github" in project && project.github && (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-accent"
+                        >
+                          GitHub Repository
+                          <ArrowUpRight className="h-4 w-4" />
+                        </a>
+                      )}
+
                     </div>
                   </div>
                 </div>
