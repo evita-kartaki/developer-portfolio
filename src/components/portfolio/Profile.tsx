@@ -1,6 +1,6 @@
 
 import Reveal from "@/components/Reveal";
-import profileImg from "@/assets/profile.jpg";
+import profileImg from "@/assets/image.jpg";
 
 const stats = [
   {
